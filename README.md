@@ -6,9 +6,9 @@
              
 ### 🛠️ My Recent Projects
 
+- [Tattoo Cover Up Ideas](https://tattoocoverupideas.com/) – Upload a photo of the tattoo you want gone. See a realistic cover-up on your own skin in seconds, then take the image and stencil to your artist.
 - [Excel to Chart Maker](https://exceltochartmaker.com/) – Convert Excel/CSV data into interactive bar, pie, and line charts instantly.
 - [Tours & Travel Management App](https://travel-mvp-dev.vercel.app/) – Full-stack web app to create and manage travel packages with dynamic itineraries.
-- [Pixel to Inches Converter](https://pixeltoinches.com/) – Handy tool to convert between pixels and inches, including support for various screen resolutions.
 
 
 ### Tech Stack
